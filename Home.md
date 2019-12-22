@@ -10,4 +10,5 @@ El bot Pipa tiene muchas funciones de música, útiles o divertidas. Está en co
 El bot actualmente solo está disponible en idioma español
 
 ### Código libre
-El código de Pipa es completamente libre y gratuito y se puede utilizar en tus bots, pudiendo personalizarlo si quieres o copiarlo explícitamente sin costo alguno
+El código de Pipa es completamente libre y gratuito y se puede utilizar en tus bots, pudiendo personalizarlo si quieres o copiarlo sin costo alguno.
+El código de Pipa no se puede vender ni ganar dinero usándolo, ya sea vendiendo el código o partes de él o de cualquier otra forma.
