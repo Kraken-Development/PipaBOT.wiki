@@ -1,7 +1,7 @@
 # ¿Qué es Pipa?
 
 Pipa es un bot multifuncional de Discord desarrollado en node.js por Blox y GatoLandia el 22 de noviembre de 2019 bajo la licencia GNU General Public Licence v3.0  
-El bot está actualmente en la versión 1.1.4 con un total de 28 comandos utilizables.
+El bot está actualmente en la versión 1.1.5 con un total de 30 comandos utilizables.
 
 ### Funciones
 El bot Pipa tiene muchas funciones de música, útiles o divertidas. Está en constante desarrollo y se aceptan todo tipo de requestas
